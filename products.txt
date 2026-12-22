@@ -1,0 +1,7 @@
+# id name price(RM) stock
+101 Mineral_Water 1.50 5
+102 Coffee_Can 3.00 7
+103 Biscuit 2.50 5
+104 Sandwich 4.50 3
+105 Milk_Tea 3.50 0
+106 Chocolate_Bar 2.00 2

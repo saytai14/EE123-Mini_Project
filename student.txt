@@ -1,0 +1,6 @@
+# matricId name balance(RM)
+26101 Ali 18.50
+26102 Siti 15.00
+26103 Kumar 3.50
+26104 Mei 1.00
+25111 kl 49.00
